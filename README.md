@@ -47,7 +47,7 @@ weather-app/
 
 ```bash
 git clone <repository-url>
-cd weather-app
+cd DevOpsProject1
 ```
 
 ### Install dependencies
@@ -63,6 +63,7 @@ Create a `.env` file:
 ```env
 API_KEY=your_openweather_api_key
 ```
+The API_KEY is free to get at : https://home.openweathermap.org/api_keys 
 
 ### Start the application
 
@@ -137,6 +138,6 @@ Automated steps:
 - Automated image delivery
 
 
-## Author
+## Author  ©iulian03-exe
 
-Built as a personal DevOps learning project focused on containerization and CI/CD automation. ©iulian03-exe
+Built as a personal DevOps learning project focused on containerization and CI/CD automation. 
